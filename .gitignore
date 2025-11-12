@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+.ropeproject
+
+# Model weights or large files
+*.pth
+*.pt
+
+# Streamlit cache
+.streamlit/
+
+# OS-specific
+.DS_Store
